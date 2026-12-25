@@ -1,0 +1,20 @@
+{
+  "name": "kfp",
+  "package": "kfp",
+  "version": "1.0.0",
+  "title": "مكتبة kfp للغة APL",
+  "description": "مكتبة kfp للغة APL. كلمات عربية للغة APL تلف حزمة kfp.",
+  "entry": "kfp_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "kfp"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "kfp"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-kfp"
+}
